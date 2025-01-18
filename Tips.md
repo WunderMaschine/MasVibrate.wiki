@@ -11,7 +11,7 @@
  * Join my [**Discord Server**](https://discord.gg/9eT6MpxgX6) for more tips, support, and plugins.
 
 # Donation
-### If you’d like to support continued development, feel free to buy one of these T-shirts in Roblox:
+**If you’d like to support continued development, feel free to buy one of these T-shirts in Roblox:**
 
 [**42** Robux, *Black*](https://www.roblox.com/catalog/116087743551881/MASCHINE-Black-Badge) / [**42** Robux, *White*](https://www.roblox.com/catalog/77484695213270/MASCHINE-White-Badge)
 
