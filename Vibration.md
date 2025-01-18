@@ -54,3 +54,12 @@ MasVibrate:PatternVibration(pattern, speed, motorChoice, channelName)
  * Similar to CustomVibration, but includes a speed parameter.
  * By default, also uses DefaultIntensity/DefaultDuration.
  * The concept is that you might pass “BurstPattern,” “WavePattern,” or “PulsePattern,” then interpret that in your extended code.
+
+# Multi-Channel Logic
+Behind all these calls, the code references a Modules script that:
+
+ * Stores each channel’s current vibration intensity and a timer for how long it should last.
+ * Applies intensities to Roblox’s HapticService for each channel, either summing them, picking the max, or using some logic to merge them.
+ * Stops a specific channel when Stop(channelName) is called or a timer runs out.
+
+Your calls in MasVibrate.luau simply gather parameters, clamp or check them and then hand them to Modules:Apply. The actual left/right motor usage can be influenced by Balance (if Balance.Enabled = true).
