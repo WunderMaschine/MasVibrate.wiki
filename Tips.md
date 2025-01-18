@@ -5,3 +5,5 @@
  * Fade: The basic fade calls only handle scheduling (e.g. “stop after X seconds”) unless you customize the Modules script for a smoother ramp.
 
  * Plugins: Keep complex logic out of the main module. This architecture helps you easily isolate features & events.
+
+ * Join my [**Discord Server**](https://discord.gg/9eT6MpxgX6) for more tips, support, and plugins.
