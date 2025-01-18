@@ -1,4 +1,3 @@
-# Tips 
 * Channel Names: Use meaningful channels like "Character", "Sound", "UI" etc. so you can easily stop or modify them separately.
 
  * Balance: If you set Balance.Enabled = false, you can manually specify "small" or "large" with motorChoice. Otherwise, Sway might override that distribution.
