@@ -1,8 +1,8 @@
+## Placing
 * Location: Place MasVibrate in ReplicatedStorage (or a similar easily accessible spot).
 * Folder Structure:
 
-<br>
-
+## About the Module
 
  * MasVibrate.lua: The main interface.
  * Modules: Internal logic handling multi-channel intensities.
