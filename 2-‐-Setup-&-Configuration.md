@@ -6,7 +6,7 @@
 
 ## About the Module
 
- * MasVibrate.lua: The main interface.
+ * MasVibrate.luau: The main interface.
  * Modules: Internal logic handling multi-channel intensities.
  * Compressor: Checks your configuration.
  * Balance: Distributes intensities left/right.
